@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Audiogram with sensitivity points -->
+  <Audiogram type="Audiogram"
+             sourceName="Health App"
+             creationDate="2024-05-10 14:30:00 -0600"
+             startDate="2024-05-10 14:00:00 -0600"
+             endDate="2024-05-10 14:30:00 -0600">
+    <MetadataEntry key="HKMetadataKeyAudiogramType" value="diagnostic"/>
+    <SensitivityPoint frequencyValue="250" frequencyUnit="Hz"
+                     leftEarValue="10" rightEarValue="15"/>
+    <SensitivityPoint frequencyValue="500" frequencyUnit="Hz"
+                     leftEarValue="15" rightEarValue="20"/>
+    <SensitivityPoint frequencyValue="1000" frequencyUnit="Hz"
+                     leftEarValue="20" rightEarValue="25"/>
+    <SensitivityPoint frequencyValue="2000" frequencyUnit="Hz"
+                     leftEarValue="25" rightEarValue="30"/>
+    <SensitivityPoint frequencyValue="4000" frequencyUnit="Hz"
+                     leftEarValue="30" rightEarValue="35"/>
+    <SensitivityPoint frequencyValue="8000" frequencyUnit="Hz"
+                     leftEarValue="35" rightEarValue="40"/>
+  </Audiogram>
+
+  <!-- Audiogram with minimal sensitivity points -->
+  <Audiogram type="Audiogram"
+             sourceName="Health App"
+             creationDate="2024-03-15 10:00:00 -0600"
+             startDate="2024-03-15 09:30:00 -0600"
+             endDate="2024-03-15 10:00:00 -0600">
+    <SensitivityPoint frequencyValue="1000" frequencyUnit="Hz"
+                     leftEarValue="5" rightEarValue="10"/>
+    <SensitivityPoint frequencyValue="4000" frequencyUnit="Hz"
+                     leftEarValue="15" rightEarValue="20"/>
+  </Audiogram>
+</HealthData>

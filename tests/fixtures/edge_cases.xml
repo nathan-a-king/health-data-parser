@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Record with minimal required attributes only -->
+  <Record type="HKQuantityTypeIdentifierHeartRate"
+          sourceName="Test Device"
+          unit="count/min"
+          creationDate="2024-06-15 10:00:00 -0600"
+          startDate="2024-06-15 10:00:00 -0600"
+          endDate="2024-06-15 10:00:00 -0600"
+          value="75"/>
+
+  <!-- Record with empty metadata (should not appear in output) -->
+  <Record type="HKQuantityTypeIdentifierStepCount"
+          sourceName="Test Device"
+          unit="count"
+          creationDate="2024-06-15 11:00:00 -0600"
+          startDate="2024-06-15 10:00:00 -0600"
+          endDate="2024-06-15 11:00:00 -0600"
+          value="500">
+    <!-- No metadata entries -->
+  </Record>
+
+  <!-- Record with special characters in attributes -->
+  <Record type="HKQuantityTypeIdentifierHeartRate"
+          sourceName="User's Apple Watch &amp; iPhone"
+          device="&lt;Device: &quot;Special&quot; &amp; &apos;Test&apos;&gt;"
+          unit="count/min"
+          creationDate="2024-06-15 12:00:00 -0600"
+          startDate="2024-06-15 12:00:00 -0600"
+          endDate="2024-06-15 12:00:00 -0600"
+          value="68">
+    <MetadataEntry key="Test &amp; Key" value="Value &lt;&gt; &quot;Special&quot;"/>
+  </Record>
+
+  <!-- Workout with no metadata, statistics, or events -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeWalking"
+           duration="20"
+           durationUnit="min"
+           sourceName="Test App"
+           creationDate="2024-06-15 13:00:00 -0600"
+           startDate="2024-06-15 12:30:00 -0600"
+           endDate="2024-06-15 12:50:00 -0600"/>
+
+  <!-- Workout with only some optional fields -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeYoga"
+           duration="30"
+           durationUnit="min"
+           totalEnergyBurned="100"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Test App"
+           creationDate="2024-06-15 14:00:00 -0600"
+           startDate="2024-06-15 13:30:00 -0600"
+           endDate="2024-06-15 14:00:00 -0600">
+    <!-- Has energy but no distance -->
+  </Workout>
+
+  <!-- Activity Summary with all minimum values -->
+  <ActivitySummary dateComponents="2024-06-10"
+                   activeEnergyBurned="0"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="0"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="0"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="0"
+                   appleStandHoursGoal="12"/>
+
+  <!-- Audiogram with no metadata -->
+  <Audiogram type="Audiogram"
+             sourceName="Test App"
+             creationDate="2024-04-01 10:00:00 -0600"
+             startDate="2024-04-01 09:30:00 -0600"
+             endDate="2024-04-01 10:00:00 -0600">
+    <SensitivityPoint frequencyValue="1000" frequencyUnit="Hz"
+                     leftEarValue="0" rightEarValue="0"/>
+  </Audiogram>
+
+  <!-- Record with float value -->
+  <Record type="HKQuantityTypeIdentifierBodyMass"
+          sourceName="Test Scale"
+          unit="kg"
+          creationDate="2024-06-15 08:00:00 -0600"
+          startDate="2024-06-15 08:00:00 -0600"
+          endDate="2024-06-15 08:00:00 -0600"
+          value="75.5"/>
+
+  <!-- Record with very large value -->
+  <Record type="HKQuantityTypeIdentifierStepCount"
+          sourceName="Test Device"
+          unit="count"
+          creationDate="2024-06-15 23:59:59 -0600"
+          startDate="2024-06-15 00:00:00 -0600"
+          endDate="2024-06-15 23:59:59 -0600"
+          value="25000"/>
+</HealthData>

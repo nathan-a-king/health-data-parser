@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Records -->
+  <Record type="HKQuantityTypeIdentifierHeartRate"
+          sourceName="Apple Watch"
+          unit="count/min"
+          creationDate="2024-06-15 10:30:05 -0600"
+          startDate="2024-06-15 10:30:00 -0600"
+          endDate="2024-06-15 10:30:00 -0600"
+          value="72">
+    <MetadataEntry key="HKMetadataKeyHeartRateMotionContext" value="1"/>
+  </Record>
+
+  <Record type="HKQuantityTypeIdentifierStepCount"
+          sourceName="iPhone"
+          unit="count"
+          creationDate="2024-06-15 10:00:00 -0600"
+          startDate="2024-06-15 09:00:00 -0600"
+          endDate="2024-06-15 10:00:00 -0600"
+          value="1000"/>
+
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned"
+          sourceName="Apple Watch"
+          unit="kcal"
+          creationDate="2024-06-14 12:00:00 -0600"
+          startDate="2024-06-14 11:00:00 -0600"
+          endDate="2024-06-14 12:00:00 -0600"
+          value="125.3"/>
+
+  <!-- Workouts -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeRunning"
+           duration="45.5"
+           durationUnit="min"
+           totalDistance="5.2"
+           totalDistanceUnit="km"
+           totalEnergyBurned="350"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Apple Watch"
+           creationDate="2024-06-15 07:00:00 -0600"
+           startDate="2024-06-15 06:00:00 -0600"
+           endDate="2024-06-15 06:45:30 -0600">
+    <MetadataEntry key="HKMetadataKeyIndoorWorkout" value="0"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate"
+                      startDate="2024-06-15 06:00:00 -0600"
+                      endDate="2024-06-15 06:45:30 -0600"
+                      average="145"
+                      minimum="120"
+                      maximum="165"
+                      sum="6555"
+                      unit="count/min"/>
+    <WorkoutEvent type="HKWorkoutEventTypePause"
+                 date="2024-06-15 06:15:00 -0600"
+                 duration="2"
+                 durationUnit="min"/>
+  </Workout>
+
+  <Workout workoutActivityType="HKWorkoutActivityTypeCycling"
+           duration="30"
+           durationUnit="min"
+           totalDistance="10.5"
+           totalDistanceUnit="km"
+           totalEnergyBurned="200"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Strava"
+           creationDate="2024-06-14 17:00:00 -0600"
+           startDate="2024-06-14 16:00:00 -0600"
+           endDate="2024-06-14 16:30:00 -0600"/>
+
+  <!-- Activity Summaries -->
+  <ActivitySummary dateComponents="2024-06-15"
+                   activeEnergyBurned="550.5"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="60"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="45"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="12"
+                   appleStandHoursGoal="12"/>
+
+  <ActivitySummary dateComponents="2024-06-14"
+                   activeEnergyBurned="350.2"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="40"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="20"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="8"
+                   appleStandHoursGoal="12"/>
+
+  <!-- Audiograms -->
+  <Audiogram type="Audiogram"
+             sourceName="Health App"
+             creationDate="2024-05-10 14:30:00 -0600"
+             startDate="2024-05-10 14:00:00 -0600"
+             endDate="2024-05-10 14:30:00 -0600">
+    <SensitivityPoint frequencyValue="1000" frequencyUnit="Hz"
+                     leftEarValue="20" rightEarValue="25"/>
+    <SensitivityPoint frequencyValue="4000" frequencyUnit="Hz"
+                     leftEarValue="30" rightEarValue="35"/>
+  </Audiogram>
+</HealthData>

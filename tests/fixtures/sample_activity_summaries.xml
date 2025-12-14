@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Activity Summary with all rings completed -->
+  <ActivitySummary dateComponents="2024-06-15"
+                   activeEnergyBurned="550.5"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="60"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="45"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="12"
+                   appleStandHoursGoal="12"/>
+
+  <!-- Activity Summary with partial completion -->
+  <ActivitySummary dateComponents="2024-06-14"
+                   activeEnergyBurned="350.2"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="40"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="20"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="8"
+                   appleStandHoursGoal="12"/>
+
+  <!-- Activity Summary with minimal activity -->
+  <ActivitySummary dateComponents="2024-06-13"
+                   activeEnergyBurned="125.8"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="15"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="5"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="4"
+                   appleStandHoursGoal="12"/>
+
+  <!-- Activity Summary exceeding goals -->
+  <ActivitySummary dateComponents="2024-06-12"
+                   activeEnergyBurned="750.3"
+                   activeEnergyBurnedGoal="500"
+                   activeEnergyBurnedUnit="kcal"
+                   appleMoveTime="90"
+                   appleMoveTimeGoal="50"
+                   appleExerciseTime="60"
+                   appleExerciseTimeGoal="30"
+                   appleStandHours="14"
+                   appleStandHoursGoal="12"/>
+</HealthData>

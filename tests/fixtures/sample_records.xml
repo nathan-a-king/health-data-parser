@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Heart Rate Record with metadata -->
+  <Record type="HKQuantityTypeIdentifierHeartRate"
+          sourceName="Apple Watch"
+          sourceVersion="10.0"
+          device="&lt;&lt;HKDevice: 0x12345&gt;, name:Apple Watch, manufacturer:Apple Inc.&gt;"
+          unit="count/min"
+          creationDate="2024-06-15 10:30:05 -0600"
+          startDate="2024-06-15 10:30:00 -0600"
+          endDate="2024-06-15 10:30:00 -0600"
+          value="72">
+    <MetadataEntry key="HKMetadataKeyHeartRateMotionContext" value="1"/>
+  </Record>
+
+  <!-- Step Count Record without metadata -->
+  <Record type="HKQuantityTypeIdentifierStepCount"
+          sourceName="iPhone"
+          sourceVersion="17.0"
+          unit="count"
+          creationDate="2024-06-15 10:00:00 -0600"
+          startDate="2024-06-15 09:00:00 -0600"
+          endDate="2024-06-15 10:00:00 -0600"
+          value="1000"/>
+
+  <!-- Heart Rate Variability with HRV metadata -->
+  <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN"
+          sourceName="Apple Watch"
+          sourceVersion="10.0"
+          unit="ms"
+          creationDate="2024-06-15 11:00:00 -0600"
+          startDate="2024-06-15 10:55:00 -0600"
+          endDate="2024-06-15 10:55:00 -0600"
+          value="45.5">
+    <HeartRateVariabilityMetadataList>
+      <InstantaneousBeatsPerMinute bpm="68" time="10:55:00.123"/>
+      <InstantaneousBeatsPerMinute bpm="70" time="10:55:01.234"/>
+      <InstantaneousBeatsPerMinute bpm="69" time="10:55:02.345"/>
+    </HeartRateVariabilityMetadataList>
+  </Record>
+
+  <!-- Active Energy Burned -->
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned"
+          sourceName="Apple Watch"
+          sourceVersion="10.0"
+          unit="kcal"
+          creationDate="2024-06-15 12:00:00 -0600"
+          startDate="2024-06-15 11:00:00 -0600"
+          endDate="2024-06-15 12:00:00 -0600"
+          value="125.3"/>
+
+  <!-- Blood Pressure Systolic -->
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic"
+          sourceName="Health App"
+          unit="mmHg"
+          creationDate="2024-06-15 08:30:00 -0600"
+          startDate="2024-06-15 08:30:00 -0600"
+          endDate="2024-06-15 08:30:00 -0600"
+          value="120">
+    <MetadataEntry key="HKMetadataKeyBloodPressureSensorLocation" value="1"/>
+  </Record>
+</HealthData>

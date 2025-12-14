@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <!-- Running Workout with statistics and events -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeRunning"
+           duration="45.5"
+           durationUnit="min"
+           totalDistance="5.2"
+           totalDistanceUnit="km"
+           totalEnergyBurned="350"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Apple Watch"
+           sourceVersion="10.0"
+           creationDate="2024-06-15 07:00:00 -0600"
+           startDate="2024-06-15 06:00:00 -0600"
+           endDate="2024-06-15 06:45:30 -0600">
+    <MetadataEntry key="HKMetadataKeyIndoorWorkout" value="0"/>
+    <MetadataEntry key="HKMetadataKeyWeatherTemperature" value="22 degC"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate"
+                      startDate="2024-06-15 06:00:00 -0600"
+                      endDate="2024-06-15 06:45:30 -0600"
+                      average="145"
+                      minimum="120"
+                      maximum="165"
+                      sum="6555"
+                      unit="count/min"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierDistanceWalkingRunning"
+                      startDate="2024-06-15 06:00:00 -0600"
+                      endDate="2024-06-15 06:45:30 -0600"
+                      average="0"
+                      minimum="0"
+                      maximum="0"
+                      sum="5200"
+                      unit="m"/>
+    <WorkoutEvent type="HKWorkoutEventTypePause"
+                 date="2024-06-15 06:15:00 -0600"
+                 duration="2"
+                 durationUnit="min"/>
+    <WorkoutEvent type="HKWorkoutEventTypeResume"
+                 date="2024-06-15 06:17:00 -0600"/>
+    <WorkoutEvent type="HKWorkoutEventTypeLap"
+                 date="2024-06-15 06:30:00 -0600"/>
+  </Workout>
+
+  <!-- Cycling Workout minimal -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeCycling"
+           duration="30"
+           durationUnit="min"
+           totalDistance="10.5"
+           totalDistanceUnit="km"
+           totalEnergyBurned="200"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Strava"
+           creationDate="2024-06-14 17:00:00 -0600"
+           startDate="2024-06-14 16:00:00 -0600"
+           endDate="2024-06-14 16:30:00 -0600"/>
+
+  <!-- Swimming Workout -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeSwimming"
+           duration="60"
+           durationUnit="min"
+           totalDistance="2000"
+           totalDistanceUnit="m"
+           totalEnergyBurned="400"
+           totalEnergyBurnedUnit="kcal"
+           sourceName="Apple Watch"
+           creationDate="2024-06-13 19:00:00 -0600"
+           startDate="2024-06-13 18:00:00 -0600"
+           endDate="2024-06-13 19:00:00 -0600">
+    <MetadataEntry key="HKMetadataKeyIndoorWorkout" value="1"/>
+    <MetadataEntry key="HKMetadataKeySwimmingLocationType" value="1"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate"
+                      startDate="2024-06-13 18:00:00 -0600"
+                      endDate="2024-06-13 19:00:00 -0600"
+                      average="130"
+                      minimum="110"
+                      maximum="150"
+                      sum="7800"
+                      unit="count/min"/>
+    <WorkoutEvent type="HKWorkoutEventTypeLap"
+                 date="2024-06-13 18:15:00 -0600"/>
+    <WorkoutEvent type="HKWorkoutEventTypeLap"
+                 date="2024-06-13 18:30:00 -0600"/>
+    <WorkoutEvent type="HKWorkoutEventTypeLap"
+                 date="2024-06-13 18:45:00 -0600"/>
+  </Workout>
+</HealthData>
